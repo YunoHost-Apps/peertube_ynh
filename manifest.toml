@@ -5,7 +5,7 @@ name = "PeerTube"
 description.en = "Federated video streaming platform"
 description.fr = "Plateforme fédéralisé de diffusion vidéo"
 
-version = "9.0.0~ynh1"
+version = "9.0.1~ynh1"
 
 maintainers = [ ]
 
@@ -43,8 +43,8 @@ ram.runtime = "1G"
 
 [resources]
     [resources.sources.main]
-    url = "https://github.com/Chocobozzz/PeerTube/releases/download/v9.0.0/peertube-v9.0.0.tar.xz"
-    sha256 = "f29a31ccf55289adafe886fac345090cba742a921f404d9cb4703ab247f02ba2"
+    url = "https://github.com/Chocobozzz/PeerTube/releases/download/v9.0.1/peertube-v9.0.1.tar.xz"
+    sha256 = "9c51b5326ff39205341b36d206ccc55ecfa629bfec9d14fa9ea878ab9efc16f5"
     autoupdate.strategy = "latest_github_release"
     autoupdate.asset = "^peertube-v.*\\.tar\\.xz$"
 
